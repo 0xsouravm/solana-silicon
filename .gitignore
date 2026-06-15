@@ -1,0 +1,12 @@
+.DS_Store
+
+# Anchor / Solana
+.anchor
+target
+**/*.rs.bk
+test-ledger
+.surfpool
+
+# Node
+node_modules
+.yarn
