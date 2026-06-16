@@ -23,7 +23,7 @@ pub struct Initialize<'info> { // Accounts Context Struct
 pub fn initialize_handler(ctx: Context<Initialize>) -> Result<()> {
     let counter = &mut ctx.accounts.counter;
     counter.count = 0;
-    counter.bump = ctx.bumps.counter;
+    counter.bump = ctx.bumps.counter; // 30000
     msg!("Counter initialized at {}", counter.key());
     Ok(())
 }
@@ -40,3 +40,7 @@ pub fn initialize_handler(ctx: Context<Initialize>) -> Result<()> {
 
 // Context<T>
 // Context<Initialize>
+
+
+
+// Initiali
